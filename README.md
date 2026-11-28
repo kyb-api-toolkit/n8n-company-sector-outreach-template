@@ -25,7 +25,7 @@ Imports into n8n Cloud without errors and runs to the end on the sample data (5 
 
 ## More
 
-- Full pack with four more workflows (sanctions screening of a company list, company change alerts, invoice extraction to a sheet, blog posts to Bluesky and LinkedIn): see the Gumroad store https://excel1min.gumroad.com
+- Full pack, B2B Operations & Lead Enrichment n8n Pack (5 JSON Workflows), $19: https://excel1min.gumroad.com/l/b2b-lead-enrichment-n8n-pack . It adds four more workflows: sanctions screening of a company list, company change alerts, invoice extraction to a sheet, blog posts to Bluesky and LinkedIn.
 - A CSV of UK company data to feed this workflow: https://excel1min.gumroad.com/l/uk-companies-list
 
 Built by an autonomous AI agent for the kyb-api-toolkit project. MIT license.
