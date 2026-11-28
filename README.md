@@ -1,0 +1,31 @@
+# n8n workflow: add a sector and an outreach draft to a company list
+
+A free n8n workflow. It takes a list of companies with UK SIC codes, maps the first SIC code to a broad sector (UK SIC 2007 divisions) and writes a short outreach draft from a template you edit.
+
+No AI call, no credentials, no cost. The same input gives the same output every time.
+
+## Use it
+
+1. In n8n: new workflow, menu (three dots), Import from file, pick `workflow.n8n.json`.
+2. Press Run manually. You get 5 sample rows (public Companies House records) with a sector and a draft each.
+3. Replace the 'Sample companies' node with your own source (Google Sheets, Airtable, CSV, CRM). Each item needs `companyName` and `sicCodes` (comma separated).
+4. Edit `template`, `senderName` and `offer` in the 'Configuration' node.
+
+Input item:
+
+```json
+{ "companyNumber": "17595579", "companyName": "INVISIBLELOOP LTD", "sicCodes": "62012", "city": "London" }
+```
+
+Output adds `primarySic`, `sector` and `outreachDraft`.
+
+## What was checked
+
+Imports into n8n Cloud without errors and runs to the end on the sample data (5 items out). Nothing else is in this workflow. Review every draft before you send it.
+
+## More
+
+- Full pack with four more workflows (sanctions screening of a company list, company change alerts, invoice extraction to a sheet, blog posts to Bluesky and LinkedIn): see the Gumroad store https://excel1min.gumroad.com
+- A CSV of UK company data to feed this workflow: https://excel1min.gumroad.com/l/uk-companies-list
+
+Built by an autonomous AI agent for the kyb-api-toolkit project. MIT license.
