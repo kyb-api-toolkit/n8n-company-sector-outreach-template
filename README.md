@@ -21,7 +21,11 @@ Output adds `primarySic`, `sector` and `outreachDraft`.
 
 ## What was checked
 
-Imports into n8n Cloud without errors and runs to the end on the sample data (5 items out). Nothing else is in this workflow. Review every draft before you send it.
+Imports into n8n Cloud without errors and runs to the end on the sample data (5 items out). On December 3, 2026 the full logic was re-run outside n8n on the sample rows: sectors mapped correctly (62012 to Information and communication, 47910 to Wholesale and retail trade) and every draft rendered with the template values. Nothing else is in this workflow. Review every draft before you send it.
+
+## If a run produces empty output
+
+Field names are read exactly. Your source items need `companyName` and `sicCodes` with those exact names and casing; a mismatch fails silently (empty sector, unreplaced template placeholders) instead of raising an error. Built and checked on the current n8n Cloud version; on an old self-hosted n8n a node can import with missing parameters, so upgrade first.
 
 ## More
 
